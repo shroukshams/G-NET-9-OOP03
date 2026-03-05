@@ -35,19 +35,19 @@ namespace G_NET_9_OOP03
 
             #region part2
             #region Extending the Movie Ticket Booking System
-           Cinema cinema = new Cinema();
-            cinema.OpenCinema();
-           // b.Create one of each ticket type(hardcoded data) and add them to the Cinema.
-            Ticket regularTicket = new Ticket("Regular", 10);
-            Ticket studentTicket = new Ticket("Student", 8);
-            Ticket seniorTicket = new Ticket("Senior", 7);
+           //Cinema cinema = new Cinema();
+           // cinema.OpenCinema();
+           //// b.Create one of each ticket type(hardcoded data) and add them to the Cinema.
+           // Ticket regularTicket = new Ticket("Regular", 10);
+           // Ticket studentTicket = new Ticket("Student", 8);
+           // Ticket seniorTicket = new Ticket("Senior", 7);
 
-            cinema.AddTicket(regularTicket);
-            cinema.AddTicket(studentTicket);
-            cinema.AddTicket(seniorTicket);
+           // cinema.AddTicket(regularTicket);
+           // cinema.AddTicket(studentTicket);
+           // cinema.AddTicket(seniorTicket);
             
-            cinema.PrintAllTickets();
-            cinema.CloseCinema();
+           // cinema.PrintAllTickets();
+           // cinema.CloseCinema();
 
             #endregion
             #endregion
